@@ -7,7 +7,7 @@ package com.mycompany.texteditor;
 
 /**
  *
- * @author design
+
  */
 public class TextEditorMatisse extends javax.swing.JFrame {
 
