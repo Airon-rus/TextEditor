@@ -118,7 +118,7 @@ public class TextEditorMatisse extends javax.swing.JFrame {
         if (!txtArea.getText().trim().isEmpty()) {
             int response = javax.swing.JOptionPane.showConfirmDialog(
             this,
-            "You have . Are you sure you waqnt to exit?",
+            "You have. Are you sure you waqnt to exit?",
             "Exit Warning",
             javax.swing.JOptionPane.YES_NO_OPTION,
             javax.swing.JOptionPane.WARNING_MESSAGE
